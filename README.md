@@ -35,7 +35,7 @@ localhost ansible_connection=local
 ```html
 <html>
   <body>
-    <h1>Bonjour Damien ! Votre serveur Apache est configure par Ansible.</h1>
+    <h1>Bonjour Jory ! Votre serveur Apache est configure par Ansible.</h1>
   </body>
 </html>
 ```
